@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* ===== HERO SECTION ===== */
+.hero{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #000000, #1a001f, #330033);
+    padding: 10px 10%;
+    overflow: hidden;
+    position: relative;
+    color: #fff;
+}
+
+/* ===== NAVIGATION ===== */
+nav{
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    width: 150px;
+}
+
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 10px 15px;
+}
+
+nav ul li a,
+.login-btn{
+    text-decoration: none;
+    color: #ffb6f9;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+.login-btn:hover{
+    color: #ff4dd2;
+}
+
+/* ===== BUTTON ===== */
+.btn{
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 40px;
+    color: #fff;
+    background: linear-gradient(45deg, #ff1493, #ff4dd2);
+    font-size: 14px;
+    border-radius: 30px;
+    transition: 0.4s ease;
+    box-shadow: 0 0 15px rgba(255, 20, 147, 0.6);
+}
+
+.btn:hover{
+    background: linear-gradient(45deg, #ff4dd2, #ff1493);
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(255, 20, 147, 0.9);
+}
+
+/* ===== CONTENT ===== */
+.content{
+    margin-top: 10%;
+    max-width: 600px;
+    padding: 20px;
+}
+
+.content h1{
+    font-size: 75px;
+    color: #ff4dd2;
+    text-shadow: 0 0 20px rgba(255, 77, 210, 0.7);
+}
+
+.content p{
+    margin: 15px 0 30px;
+    color: #f8c6f2;
+    font-size: 18px;
+}
+
+/* ===== IMAGE ===== */
+.Features-img{
+    width: 400px;
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    background: transparent;
+}
+
+/* ===== ANIMATION ===== */
+.anim{
+    opacity: 0;
+    transform: translateY(30px);
+    animation: moveup 0.5s linear forwards;
+}
+
+@keyframes moveup{
+    100%{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
